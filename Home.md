@@ -45,3 +45,12 @@ flowchart LR
 | `P3` | `Ideas` | [`#132`](https://github.com/Colorado-Startups/photon-mountain/issues/132), [`#122`](https://github.com/Colorado-Startups/photon-mountain/issues/122), [`#123`](https://github.com/Colorado-Startups/photon-mountain/issues/123), [`#124`](https://github.com/Colorado-Startups/photon-mountain/issues/124), [`#32`](https://github.com/Colorado-Startups/photon-mountain/issues/32) | FIBO 2.0 art sort, Summit Night / map shadow / collaboration line / map error-notice cleanups |
 | `P0`/`P1`/`P2` | `Done` | [`#146`](https://github.com/Colorado-Startups/photon-mountain/pull/146) (closes `#144`), [`#143`](https://github.com/Colorado-Startups/photon-mountain/pull/143), [`#140`](https://github.com/Colorado-Startups/photon-mountain/pull/140), [`#139`](https://github.com/Colorado-Startups/photon-mountain/pull/139), [`#138`](https://github.com/Colorado-Startups/photon-mountain/issues/138), [`#137`](https://github.com/Colorado-Startups/photon-mountain/pull/137) | Live `/map/` `99 sq mi` / `10`-road sync (credit to `@Beehtrix`), `photonmountain.co` launch & W3B OSS parity |
 | Board | Live | [`Project #7`](https://github.com/orgs/Colorado-Startups/projects/7) | Complete prioritized backlog (`36` items: `10` active above `26` `Done`, `P0..P3` ordered) |
+
+## 🤝 Attribution & Region Games Sync
+
+> Built jointly by Colorado Startups and Colorado Compute.
+
+| Metric | State | Tracker |
+| --- | --- | --- |
+| Region Games Hub | `Photon Mountain` ranked live #1 to #6 on `coloradostartups.org` (`website#234`, `ce462ef`) | [`Project #7`](https://github.com/orgs/Colorado-Startups/projects/7) |
+| Co-Brand & Site | `photonmountain.co` synchronized with `/regions/photon-mountain/` | [Issues](https://github.com/Colorado-Startups/photon-mountain/issues) |
