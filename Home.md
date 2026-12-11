@@ -38,11 +38,11 @@ flowchart LR
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#FFF9E6","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  F["Features & Improvements"] --> B["Project #7<br/>3 Next · 2 Ideas · 27 Done"]
+  F["Features & Improvements"] --> B["Project #7<br/>3 Next · 2 Ideas · 28 Done"]
   E["Bugs, Errors & Quick Fixes"] --> I["GitHub Issues<br/>6 Open (P1 to P3) · Closed"]
 ```
 
-## 🎯 [Project Board #7](https://github.com/orgs/Colorado-Startups/projects/7) (`32` Items: `5` Active `P1` to `P3` Above `27` `Done`, `0` Bugs)
+## 🎯 [Project Board #7](https://github.com/orgs/Colorado-Startups/projects/7) (`33` Items: `5` Active `P1` to `P3` Above `28` `Done`, `0` Bugs)
 
 | # | Priority | Lane | Card | Scope |
 | ---: | :---: | --- | --- | --- |
@@ -51,7 +51,7 @@ flowchart LR
 | `3` | `P2` | `Next` | Brand `v5` rollout: dragon crest, white/gold palette, pinned `brand.lock.json`, tooling | Replace Summit Sun, `var(--ink)` dark grounds, `#000` shadows & wire `brand_tokens.py` (consolidates `#122`, `#123`, `#125`–`#127`) |
 | `4` | `P3` | `Ideas` | Art: sort infographics into data and illustration for a FIBO `2.0` redo | Split `photon_mountain.html`/`_build.py` charts vs FIBO `2.0` illustrations (migrated `#132`) |
 | `5` | `P3` | `Ideas` | Expand corridor company roster from CPIA directory & watchlist | Parse JS-loaded CPIA directory + re-check section `10` watchlist via CO SoS |
-| `Done` | `P1`–`P2` | `Done` | [`#148`](https://github.com/Colorado-Startups/photon-mountain/pull/148), [`#149`](https://github.com/Colorado-Startups/photon-mountain/pull/149), [`#140`](https://github.com/Colorado-Startups/photon-mountain/pull/140), [`#143`](https://github.com/Colorado-Startups/photon-mountain/pull/143), [`#139`](https://github.com/Colorado-Startups/photon-mountain/pull/139), [`#137`](https://github.com/Colorado-Startups/photon-mountain/pull/137), [`#133`](https://github.com/Colorado-Startups/photon-mountain/pull/133), `#58`–`#95` | `27` shipped features & milestones (`92 sq mi` loop sync, visual docs consolidation, `photonmountain.co` apex launch) |
+| `Done` | `P1`–`P2` | `Done` | [`#155`](https://github.com/Colorado-Startups/photon-mountain/pull/155), [`#154`](https://github.com/Colorado-Startups/photon-mountain/pull/154), [`#149`](https://github.com/Colorado-Startups/photon-mountain/pull/149), [`#148`](https://github.com/Colorado-Startups/photon-mountain/pull/148), [`#140`](https://github.com/Colorado-Startups/photon-mountain/pull/140), [`#143`](https://github.com/Colorado-Startups/photon-mountain/pull/143), [`#139`](https://github.com/Colorado-Startups/photon-mountain/pull/139), [`#137`](https://github.com/Colorado-Startups/photon-mountain/pull/137), [`#133`](https://github.com/Colorado-Startups/photon-mountain/pull/133), `#58`–`#95` | `28` shipped features & milestones (`92 sq mi` loop sync, visual docs consolidation, root docs & Worker hardening docs, `photonmountain.co` launch) |
 
 ## 🐛 [GitHub Issues](https://github.com/Colorado-Startups/photon-mountain/issues) (Bugs, Errors & Quick Fixes, Ordered `P1` to `P3`)
 
@@ -75,7 +75,16 @@ flowchart LR
 | [`00_project_system/tasks.md`](https://github.com/Colorado-Startups/photon-mountain/blob/main/00_project_system/tasks.md) | Work queue synced with [`Project #7`](https://github.com/orgs/Colorado-Startups/projects/7) and [Issues](https://github.com/Colorado-Startups/photon-mountain/issues) |
 | [`03_deliverables/maps/README.md`](https://github.com/Colorado-Startups/photon-mountain/blob/main/03_deliverables/maps/README.md) | `9`-road Census ring, `53`-marker ODbL atlas, and parity checks |
 | [`site/README.md`](https://github.com/Colorado-Startups/photon-mountain/blob/main/site/README.md) | `photonmountain.co` Astro app, Cloudflare Worker, routes, and `/mcp` |
+| [`CONTRIBUTING`](https://github.com/Colorado-Startups/photon-mountain/blob/main/CONTRIBUTING.md) · [`SECURITY`](https://github.com/Colorado-Startups/photon-mountain/blob/main/SECURITY.md) · [`THREAT-MODEL`](https://github.com/Colorado-Startups/photon-mountain/blob/main/THREAT-MODEL.md) · [`SUPPORT`](https://github.com/Colorado-Startups/photon-mountain/blob/main/SUPPORT.md) | Contributor setup (`4` CI checks), Worker security posture, threat matrix, and support templates |
 | [`LICENSING.md`](https://github.com/Colorado-Startups/photon-mountain/blob/main/LICENSING.md) | `CC0 1.0`, `0BSD`, `ODbL 1.0`, and third-party license exceptions |
+
+## ⏭️ Session Handoff (Next Session Pickup)
+
+| Track | First Pickup Item | Where |
+| --- | --- | --- |
+| **Highest-priority Bug (`P1`)** | Resolve `6` Dependabot alerts (`#5`–`#11`) & harden `.coloradostartups.workers.dev` suffix | [`#153`](https://github.com/Colorado-Startups/photon-mountain/issues/153) · [`#141`](https://github.com/Colorado-Startups/photon-mountain/issues/141) |
+| **Highest-priority Feature (`P1`)** | Sync local events, startups, and `/mcp` feed with Region Games; update Felt map boundary + notes | [Project #7 (`[00]`–`[01]`)](https://github.com/orgs/Colorado-Startups/projects/7) |
+| **Daily Data Sync** | `.github/workflows/sync-cs-data.yml` picks up any upstream `coloradostartups.org/data/regions.json` deltas (such as `PR #257` Aero Plateau `98 sq mi`) | [`data/cs-regions.json`](https://github.com/Colorado-Startups/photon-mountain/blob/main/data/cs-regions.json) |
 
 ## 🤝 Attribution & Region Games Sync
 
