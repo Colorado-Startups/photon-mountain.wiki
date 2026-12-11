@@ -26,36 +26,44 @@ flowchart LR
 | Corridor Coverage | `47` companies · `8` research anchors · `53` mapped OSM sites | [`02_substance/`](https://github.com/Colorado-Startups/photon-mountain/tree/main/02_substance) · [`03_deliverables/maps/`](https://github.com/Colorado-Startups/photon-mountain/tree/main/03_deliverables/maps) |
 | MCP & Discovery | [`photonmountain.co/mcp`](https://photonmountain.co/mcp) (`11` tools), `api-catalog`, `server-card.json`, `ai-catalog.json`, `llms.txt`, `llms-full.txt` | [`site/README.md`](https://github.com/Colorado-Startups/photon-mountain/blob/main/site/README.md) |
 
-## 🧭 Architecture & DNS/Security Posture
+## 🧭 Architecture, Security & Work Routing
 
 | Control / Layer | State |
 |---|---|
 | Site & Worker | Astro 7 static assets + `site/src/worker.ts` (edge rate-limited `60 req/60s` via `MCP_LIMIT`) |
 | Upstream Sync | `.github/workflows/sync-cs-data.yml` (daily JSON normalization check against `coloradostartups.org/data/regions.json`) |
 | Zone & Edge | `$0` Free Cloudflare zone, RUM off, apex `photonmountain.co` (`0` `noindex`), `*.workers.dev` preview (`noindex`) |
-| DNSSEC | `active` (`DS 2371 13 2` verified on `1.1.1.1`) |
-| Mail Lockdown | Null MX `0 .`, SPF `-all`, strict DMARC, Null DKIM `*._domainkey` live |
+| DNSSEC & Mail | `active` (`DS 2371 13 2` on `1.1.1.1`) · Null MX `0 .`, SPF `-all`, strict DMARC, Null DKIM `*._domainkey` live |
 
-## 🎯 Project Board `#7` (`42` Items: `13` Active `P1` to `P3` Above `29` `Done`)
+```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#FFF9E6","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
+flowchart LR
+  F["Features & Improvements"] --> B["Project #7<br/>3 Next · 2 Ideas · 27 Done"]
+  E["Bugs, Errors & Quick Fixes"] --> I["GitHub Issues<br/>6 Open (P1 to P3) · Closed"]
+```
 
-| Order | Priority | Column | Item | Scope |
+## 🎯 [Project Board #7](https://github.com/orgs/Colorado-Startups/projects/7) (`32` Items: `5` Active `P1` to `P3` Above `27` `Done`, `0` Bugs)
+
+| # | Priority | Lane | Card | Scope |
 | ---: | :---: | --- | --- | --- |
-| `1` | `P1` | `Next` | [`#141`](https://github.com/Colorado-Startups/photon-mountain/issues/141) | Harden `allowedHostsFor` in `site/src/mcp/server.ts` to `.coloradostartups.workers.dev` |
-| `2` | `P1` | `Next` | Draft Card | Sync `photonmountain.co` local events, startups, and `/mcp` feed with Region Games |
-| `3` | `P2` | `Next` | [`#150`](https://github.com/Colorado-Startups/photon-mountain/issues/150) | Update external Felt map boundary (`9`-road, `92 sq mi`) plus `Rev 7z` and `Rev 8a` marker notes |
-| `4` | `P2` | `Next` | [`#142`](https://github.com/Colorado-Startups/photon-mountain/issues/142) | Update `LICENSING.md` artwork row to include Gemini Image Generation (Google) |
-| `5` | `P2` | `Next` | [`#125`](https://github.com/Colorado-Startups/photon-mountain/issues/125), [`#126`](https://github.com/Colorado-Startups/photon-mountain/issues/126), [`#127`](https://github.com/Colorado-Startups/photon-mountain/issues/127) | Switch build deliverables to white/gold + dragon crest, wire `brand_tokens.py` to `brand.lock.json`, and update Cowork/check palette |
-| `6` | `P3` | `Ideas` | [`#132`](https://github.com/Colorado-Startups/photon-mountain/issues/132) | Sort infographics into data and illustration for a FIBO `2.0` redo |
-| `7` | `P3` | `Ideas` | Draft Card | Expand [`02_substance/colorado_photonics_companies.md`](https://github.com/Colorado-Startups/photon-mountain/blob/main/02_substance/colorado_photonics_companies.md) from CPIA directory and watchlist |
-| `8` | `P3` | `Ideas` | [`#122`](https://github.com/Colorado-Startups/photon-mountain/issues/122), [`#123`](https://github.com/Colorado-Startups/photon-mountain/issues/123), [`#124`](https://github.com/Colorado-Startups/photon-mountain/issues/124), [`#32`](https://github.com/Colorado-Startups/photon-mountain/issues/32) | Summit Night dark grounds, `#000` map shadows, Colorado AI lines, and map error-notice cleanups |
-| `9+` | `P0` to `P2` | `Done` | [`#148`](https://github.com/Colorado-Startups/photon-mountain/pull/148), [`#149`](https://github.com/Colorado-Startups/photon-mountain/pull/149), [`#138`](https://github.com/Colorado-Startups/photon-mountain/issues/138), [`#140`](https://github.com/Colorado-Startups/photon-mountain/pull/140), [`#143`](https://github.com/Colorado-Startups/photon-mountain/pull/143), [`#146`](https://github.com/Colorado-Startups/photon-mountain/pull/146) (closes `#144`), [`#139`](https://github.com/Colorado-Startups/photon-mountain/pull/139), [`#137`](https://github.com/Colorado-Startups/photon-mountain/pull/137) | Shipped `92 sq mi` (`9`-road) sync (`a26e8ea`), visual docs consolidation (`9282912`, closes `#147`), `/map/` live stat sync (`@Beehtrix`), `photonmountain.co` apex launch, and W3B OSS parity (`29` completed items on [`Project #7`](https://github.com/orgs/Colorado-Startups/projects/7)) |
+| `1` | `P1` | `Next` | Sync `photonmountain.co` local events, startups, and `/mcp` feed with Region Games | Align explorer, scorecard, and MCP discovery with `coloradostartups.org` |
+| `2` | `P2` | `Next` | Update external Felt map to `9`-road `92 sq mi` boundary & `Rev 7z`/`8a` notes | Sync public [Felt map](https://felt.com/map/Photon-Mountain-the-corridor-built-with-light-OSOsyDNWTDe1acx9BDkkJ4D) polygon + `11` marker notes (migrated `#150`) |
+| `3` | `P2` | `Next` | Brand `v5` rollout: dragon crest, white/gold palette, pinned `brand.lock.json`, tooling | Replace Summit Sun, `var(--ink)` dark grounds, `#000` shadows & wire `brand_tokens.py` (consolidates `#122`, `#123`, `#125`–`#127`) |
+| `4` | `P3` | `Ideas` | Art: sort infographics into data and illustration for a FIBO `2.0` redo | Split `photon_mountain.html`/`_build.py` charts vs FIBO `2.0` illustrations (migrated `#132`) |
+| `5` | `P3` | `Ideas` | Expand corridor company roster from CPIA directory & watchlist | Parse JS-loaded CPIA directory + re-check section `10` watchlist via CO SoS |
+| `Done` | `P1`–`P2` | `Done` | [`#148`](https://github.com/Colorado-Startups/photon-mountain/pull/148), [`#149`](https://github.com/Colorado-Startups/photon-mountain/pull/149), [`#140`](https://github.com/Colorado-Startups/photon-mountain/pull/140), [`#143`](https://github.com/Colorado-Startups/photon-mountain/pull/143), [`#139`](https://github.com/Colorado-Startups/photon-mountain/pull/139), [`#137`](https://github.com/Colorado-Startups/photon-mountain/pull/137), [`#133`](https://github.com/Colorado-Startups/photon-mountain/pull/133), `#58`–`#95` | `27` shipped features & milestones (`92 sq mi` loop sync, visual docs consolidation, `photonmountain.co` apex launch) |
 
-## 🐛 GitHub Issues (Tracked Bugs, Off-Board)
+## 🐛 [GitHub Issues](https://github.com/Colorado-Startups/photon-mountain/issues) (Bugs, Errors & Quick Fixes, Ordered `P1` to `P3`)
 
-| Priority | State | Issue | Scope |
-| :---: | --- | --- | --- |
-| `P3` | `Open` | [`#152`](https://github.com/Colorado-Startups/photon-mountain/issues/152) | `SEEL` dot (`r=10.0`) obscures `SEEC` pointer target in `photon_mountain_vision.html` |
-| `P2` | `Closed` | [`#151`](https://github.com/Colorado-Startups/photon-mountain/issues/151) | Fixed `MapPoster.astro` `ringPath` `step=6` corner clipping and KML/JSX attribution in [`PR #148`](https://github.com/Colorado-Startups/photon-mountain/pull/148) (`a26e8ea`) |
+| # | Priority | Type | Issue | Fix |
+| ---: | :---: | :---: | --- | --- |
+| `1` | `P1` | `Bug` | [`#153`](https://github.com/Colorado-Startups/photon-mountain/issues/153) | Resolve `6` open Dependabot alerts (`cross-spawn` critical/high, `css-what` medium) in `package-lock.json` |
+| `2` | `P1` | `Task` | [`#141`](https://github.com/Colorado-Startups/photon-mountain/issues/141) | Harden `allowedHostsFor` in `site/src/mcp/server.ts` to `.coloradostartups.workers.dev` |
+| `3` | `P2` | `Bug` | [`#124`](https://github.com/Colorado-Startups/photon-mountain/issues/124) | Remove `5` remaining `"in collaboration with Colorado AI"` footer lines across infographic HTML & scripts |
+| `4` | `P2` | `Task` | [`#142`](https://github.com/Colorado-Startups/photon-mountain/issues/142) | Add `Gemini Image Generation (Google)` to artwork row in `LICENSING.md#L13` |
+| `5` | `P3` | `Bug` | [`#152`](https://github.com/Colorado-Startups/photon-mountain/issues/152) | Separate `SEEL` (`r=10.0`) & `SEEC` pointer targets in `photon_mountain_vision_build.py` |
+| `6` | `P3` | `Bug` | [`#32`](https://github.com/Colorado-Startups/photon-mountain/issues/32) | Close `3` small map error-notice & null-geometry CI gaps in `03_deliverables/maps/index.html` |
+| `Done` | `Closed` | `History` | [Closed issues](https://github.com/Colorado-Startups/photon-mountain/issues?q=is%3Aissue+is%3Aclosed) | Completed bug/data fixes (`#151`, `#147`, `#144`, `#138`); migrated features closed cleanly to Board `#7` |
 
 ## 📚 Canonical Docs
 
