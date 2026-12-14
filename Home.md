@@ -6,9 +6,9 @@
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#FFF9E6","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
   CS["coloradostartups.org/data/regions.json<br/>US Census 9-road loop (92 sq mi)"] -. daily check .-> DATA["data/cs-regions.json<br/>+ 03_deliverables/maps/ (53 markers)"]
-  DATA --> ASTRO["site/ · Astro 7 Static Build"]
+  DATA --> ASTRO["Colorado-Startups/website region/ · 10-Surface Astro Build"]
   SUB["02_substance/<br/>Sourced Docs + 3 Clocks"] --> ASTRO
-  ASTRO --> CF["Cloudflare Worker<br/>photonmountain.co + /mcp (11 tools)"]
+  ASTRO --> CF["Cloudflare Worker<br/>photonmountain.co (10 surfaces + MCP)"]
   CF --> NET["#1 of 6 Colorado Startups Regions"]
 ```
 
@@ -21,8 +21,8 @@ flowchart LR
 | Live Domain | [`https://photonmountain.co`](https://photonmountain.co) (`HTTP/2 200`, `0` `noindex`) | Cloudflare Worker |
 | Footprint & Loop | `92 sq mi` (`0.97x` SV, `27.3 mi` span, `9` roads: `CO-93 and Broadway · US-36 and 28th St · McCaslin Blvd and Indiana St · W 64th Ave and McIntyre St · CO-58 · I-70 · Brighton Blvd · Broadway · W Colfax Ave (I-70 Bus) and US-6`) | [`website#255`](https://github.com/Colorado-Startups/website/pull/255) (`a1bd813`) · [`photon-mountain#148`](https://github.com/Colorado-Startups/photon-mountain/pull/148) (`a26e8ea`) |
 | Soft `<= 8` Road Exception | `9` roads (reduced from `10` by dropping `Pearl St`); keeps US Census TIGERweb loop `<= 100 sq mi` (`92 sq mi`) | [`03_deliverables/maps/MAP_NOTES.md`](https://github.com/Colorado-Startups/photon-mountain/blob/main/03_deliverables/maps/MAP_NOTES.md) |
-| Core Cities | `Boulder`, `Golden`, `Arvada`, `Denver` | [`data/cs-regions.json`](https://github.com/Colorado-Startups/photon-mountain/blob/main/data/cs-regions.json) |
-| 4-Way Tally | `85` Startups · `55` Investors · `32` Events · `249` Resources (`421` score) | Live [`data/cs-regions.json`](https://github.com/Colorado-Startups/photon-mountain/blob/main/data/cs-regions.json) |
+| Core Cities | `Boulder`, `Golden`, `Arvada`, `Denver` (split-metro) | [`coloradostartups.org/data/cs-regions.json`](https://coloradostartups.org/data/cs-regions.json) |
+| 4-Way Tally (`2026-12-14`) | `69` Startups · `47` Investors · `12` Events · `230` Resources (`358` score) · `5` Sponsors · `7` Mentors | Live [`cs-regions.json`](https://coloradostartups.org/data/cs-regions.json) via shared `region/` |
 | Corridor Coverage | `47` companies · `8` research anchors · `53` mapped OSM sites | [`02_substance/`](https://github.com/Colorado-Startups/photon-mountain/tree/main/02_substance) · [`03_deliverables/maps/`](https://github.com/Colorado-Startups/photon-mountain/tree/main/03_deliverables/maps) |
 | MCP & Discovery | [`photonmountain.co/mcp`](https://photonmountain.co/mcp) (`11` tools), `api-catalog`, `server-card.json`, `ai-catalog.json`, `llms.txt`, `llms-full.txt` | [`site/README.md`](https://github.com/Colorado-Startups/photon-mountain/blob/main/site/README.md) |
 
@@ -50,7 +50,7 @@ flowchart LR
 | `2` | `P2` | `Next` | Update external Felt map to `9`-road `92 sq mi` boundary & `Rev 7z`/`8a` notes | Sync public [Felt map](https://felt.com/map/Photon-Mountain-the-corridor-built-with-light-OSOsyDNWTDe1acx9BDkkJ4D) polygon + `11` marker notes (migrated `#150`) |
 | `3` | `P2` | `Next` | Brand `v5` rollout: dragon crest, white/gold palette, pinned `brand.lock.json`, tooling | Replace Summit Sun, `var(--ink)` dark grounds, `#000` shadows & wire `brand_tokens.py` (consolidates `#122`, `#123`, `#125`–`#127`) |
 | `4` | `P3` | `Ideas` | Art: sort infographics into data and illustration for a FIBO `2.0` redo | Split `photon_mountain.html`/`_build.py` charts vs FIBO `2.0` illustrations (migrated `#132`) |
-| `5` | `P3` | `Ideas` | Expand corridor company roster from CPIA directory & watchlist | Parse JS-loaded CPIA directory + re-check section `10` watchlist via CO SoS |
+| `5` | `P3` | `Ideas` | Expand corridor company roster from CPIA directory & watchlist | Parse JS-loaded CPIA directory + re-check section `10` watchlist via Colorado SoS |
 | `Done` | `P0` to `P2` | `Done` (`7`) | `7` Consolidated Milestone Cards | Apex Launch (`PR #140`, `#58`–`#95`), `9`-Road `92 sq mi` Boundary & Region Sync (`PR #148`, `#143`, `#156`), Region Games Live Scoring, Visual Docs & Wiki (`PR #137`, `#149`, `#154`, `#155`), Brand `v5` Passes `1`–`2` (`v5.0.0-rc.3`), OSS Automation & Bastion CI (`#39`, `#47`, `#53`, `#139`), Quality & Pylon Credits (`#43`, `#62`, `#133`) |
 
 ## 🐛 [GitHub Issues](https://github.com/Colorado-Startups/photon-mountain/issues) (Bugs, Errors & Quick Fixes, Ordered `P1` to `P3`)
