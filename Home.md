@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.0.0/dist/crests/photon-mountain-512.png" alt="Photon Mountain crest: a dragon" width="96">
+<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.10.0/dist/crests/photon-mountain-512.png" alt="Photon Mountain crest: a dragon" width="96">
 
 # Photon Mountain Wiki
 
@@ -51,7 +51,7 @@ flowchart LR
 | `3` | `P2` | `Next` | Brand `v5` rollout: dragon crest, white/gold palette, pinned `brand.lock.json`, tooling | Replace Summit Sun, `var(--ink)` dark grounds, `#000` shadows & wire `brand_tokens.py` (consolidates `#122`, `#123`, `#125`–`#127`) |
 | `4` | `P3` | `Ideas` | Art: sort infographics into data and illustration for a FIBO `2.0` redo | Split `photon_mountain.html`/`_build.py` charts vs FIBO `2.0` illustrations (migrated `#132`) |
 | `5` | `P3` | `Ideas` | Expand corridor company roster from CPIA directory & watchlist | Parse JS-loaded CPIA directory + re-check section `10` watchlist via Colorado SoS |
-| `Done` | `P0` to `P2` | `Done` (`7`) | `7` Consolidated Milestone Cards | Apex Launch (`PR #140`, `#58`–`#95`), `9`-Road `92 sq mi` Boundary & Region Sync (`PR #148`, `#143`, `#156`), Region Games Live Scoring, Visual Docs & Wiki (`PR #137`, `#149`, `#154`, `#155`), Brand `v5` Passes `1`–`2` (`v5.0.0-rc.3`), OSS Automation & Bastion CI (`#39`, `#47`, `#53`, `#139`), Quality & Pylon Credits (`#43`, `#62`, `#133`) |
+| `Done` | `P0` to `P2` | `Done` (`8`) | Hero Agents Rename & `7` Consolidated Milestone Cards | Hero Agents rename & `brand@v5.10.0` crest pin ([`PR #165`](https://github.com/Colorado-Startups/photon-mountain/pull/165), Decision 147, `photon-mountain-site` redeployed from `website@94fa1658`, `2026-12-24`); Apex Launch (`PR #140`, `#58` to `#95`), `9`-Road `92 sq mi` Boundary & Region Sync (`PR #148`, `#143`, `#156`), Region Games Live Scoring, Visual Docs & Wiki (`PR #137`, `#149`, `#154`, `#155`), Brand `v5` Passes `1` to `2` (`v5.0.0-rc.3`), OSS Automation & Bastion CI (`#39`, `#47`, `#53`, `#139`), Quality & Pylon Credits (`#43`, `#62`, `#133`) |
 
 ## 🐛 [GitHub Issues](https://github.com/Colorado-Startups/photon-mountain/issues) (Bugs, Errors & Quick Fixes, Ordered `P1` to `P3`)
 
